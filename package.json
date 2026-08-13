@@ -1,0 +1,40 @@
+{
+  "name": "website-xray",
+  "displayName": "Website X-Ray",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Chrome extension to inspect website health, technology stack, performance, security, SEO, accessibility, and privacy.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "vitest"
+  },
+  "permissions": [],
+  "devDependencies": {
+    "@types/chrome": "^0.0.190",
+    "@types/jsdom": "^30.0.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@typescript-eslint/eslint-plugin": "^7.12.0",
+    "@typescript-eslint/parser": "^7.12.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.30.0",
+    "eslint-plugin-react": "^7.34.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.0.0",
+    "tailwindcss": "^3.4.5",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.1",
+    "vitest": "^4.1.10"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  }
+}
